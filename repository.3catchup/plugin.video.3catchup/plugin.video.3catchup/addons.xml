@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+    <addon
+        id="plugin.video.3catchup"
+        name="3Catchup"
+        version="0.1.0"
+        provider-name="3Catchup">
+
+        <requires>
+            <import addon="xbmc.python" version="3.0.0"/>
+        </requires>
+
+        <extension
+            point="xbmc.python.pluginsource"
+            library="addon.py">
+            <provides>video</provides>
+        </extension>
+
+        <extension point="xbmc.addon.metadata">
+            <summary>3Catchup for Kodi</summary>
+            <description>Virgin Media Television content for Kodi.</description>
+            <platform>all</platform>
+            <license>GPL-3.0-or-later</license>
+            <website>https://www.virginmediatelevision.ie/</website>
+        </extension>
+
+    </addon>
+</addons>
