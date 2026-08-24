@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon
+    id="repository.3catchup"
+    name="3Catchup Repository"
+    version="1.0.0"
+    provider-name="3Catchup">
+
+    <extension point="xbmc.addon.repository">
+        <dir>
+            <info compressed="false">
+                https://wchris2.github.io/Three/addons.xml
+            </info>
+            <checksum>
+                https://wchris2.github.io/Three/addons.xml.md5
+            </checksum>
+            <datadir zip="true">
+                https://wchris2.github.io/Three/
+            </datadir>
+        </dir>
+    </extension>
+
+    <extension point="xbmc.addon.metadata">
+        <summary>3Catchup Kodi Repository</summary>
+        <description>Official repository for the 3Catchup Kodi addon.</description>
+        <platform>all</platform>
+    </extension>
+
+</addon>
